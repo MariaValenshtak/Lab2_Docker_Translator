@@ -1,0 +1,13 @@
+# Віртуальне середовище
+Valenshtak/
+
+# Python кеш
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Системні файли
+.DS_Store
+Thumbs.db
